@@ -38,5 +38,5 @@ Con la llegada anticipada del fenómeno de El Niño, la vigilancia y el monitore
 
 1. **[Diseño](Diseño)**: el nodo replicado, la elección de sitios, el tipo de red, los protocolos, la implementación de MQTT y el diagrama del ecosistema IoT.
 2. **[Validación](Validación)**: la simulación en Cisco Packet Tracer, las configuraciones, las pruebas de conectividad, los problemas encontrados y cómo los resolvimos.
-3. **[Referencias y video](Referencias-y-video)**: las fuentes consultadas y el video de presentación de la solución.
+3. **[Referencias](Referencias)
 
