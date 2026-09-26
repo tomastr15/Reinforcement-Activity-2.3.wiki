@@ -12,7 +12,7 @@
 9. [Limitaciones de la simulación](#9-limitaciones-de-la-simulación)
 ## 1. Entorno de simulación
  
-La validación se realizó en Cisco Packet Tracer 9.0. El archivo de la simulación (`.pkt`) y los scripts utilizados se encuentran en el repositorio del proyecto *[agregar enlace]*.
+La validación se realizó en Cisco Packet Tracer 9.0. El archivo de la simulación (`.pkt`) y los scripts utilizados se encuentran en el repositorio del proyecto.
  
 El objetivo fue comprobar que el ecosistema diseñado funciona de extremo a extremo: que los nodos de los tres embalses llegan a la nube, que publican por MQTT, que la plataforma recibe y procesa los datos, y que el usuario final puede consultar el sistema.
  
