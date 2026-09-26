@@ -103,8 +103,6 @@ Se desarrollaron dos scripts en Python sobre la librería `mqttclient` que inclu
 - **`plataforma_mqtt.py`:** se suscribe a `sabanacentro/agua/#`, muestra la telemetría, resalta las alertas y calcula el balance hídrico de cada embalse (caudal de entrada en la cola menos caudal de salida en la presa).
 Los valores de los sensores son simulados. El nivel y el caudal descienden de forma gradual para que, en pocos segundos, se observen los tres estados de alerta (NORMAL, ADVERTENCIA y CRÍTICO).
  
-*[Enlace a los scripts en el repositorio]*
- 
 ## 7. Pruebas y resultados
  
 | # | Prueba | Resultado esperado | Resultado |
