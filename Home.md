@@ -4,8 +4,8 @@
 
 ## Integrantes
 
-- Santiago Bedoya: Diseño del componente de conectividad
-- Rafael Alejandro Rincón: Validación del diseño en Packet Tracer
+- Santiago Bedoya: Diseño y ayuda en la validación del diseño en Packet Tracer
+- Rafael Alejandro Rincón: Validación del diseño en Packet Tracer y ayuda en el diseño
 - Tomás Trujillo: Documentación y edición del video
 
 ## Contexto
